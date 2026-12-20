@@ -23,6 +23,10 @@ move_forward={
 "deadzone": 0.2,
 "events": []
 }
+attack={
+"deadzone": 0.2,
+"events": []
+}
 
 [rendering]
 renderer/rendering_method="gl_compatibility"
