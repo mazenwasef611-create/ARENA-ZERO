@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=5 format=3]
 
 [ext_resource type="Script" path="res://Scripts/player.gd" id="1_player"]
 
@@ -6,6 +6,10 @@
 size = Vector2(30, 30)
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_player"]
+radius = 0.45
+height = 1.8
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape_player"]
 radius = 0.45
 height = 1.8
 
@@ -26,8 +30,7 @@ script = ExtResource("1_player")
 mesh = SubResource("CapsuleMesh_player")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Player"]
-position = Vector3(0, 0, 0)
-shape = CapsuleShape3D.new()
+shape = SubResource("CapsuleShape_player")
 
 [node name="Camera3D" type="Camera3D" parent="."]
 position = Vector3(0, 10, 12)
